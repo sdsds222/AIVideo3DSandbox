@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<script src="https://cdn.jsdelivr.net/npm/simplex-noise@2.4.0/simplex-noise.js"></script>
+
+<head>
+    <style>
+        body {
+            margin: 0px;
+            padding: 0px;
+            overflow: hidden;
+        }
+
+        #app {
+            position: absolute;
+            left: 50%;
+            top: 40%;
+            transform: translate(-50%, -50%);
+            background-color: rgb(100, 100, 100);
+            width: 300px;
+            height: 400px;
+        }
+
+        /* 添加一个样式来显示拖动条 */
+        #slider-container {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            z-index: 1;
+            color: white;
+        }
+
+         /* 添加一个样式来显示拖动条 */
+         #slider-container1 {
+            position: absolute;
+            top: 40px;
+            left: 20px;
+            z-index: 1;
+            color: white;
+        }
+
+        input[type="range"] {
+            width: 300px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no" name="viewport" />
+    <title>3DAI视频生成沙盒</title>
+    <script src="./js/axios.min.js"></script>
+    <script type="module" src="script.js"></script>
+</head>
+
+<body>
+    <div id="container"></div>
+    <div id="ui-container" style="position: absolute; top: 10px; right: 10px; z-index: 2;">
+        <button id="toggleSettingsButton">Settings</button>
+    </div>
+
+    <div id="settingsWindow" style="display: none; position: absolute; left: 50%; top: 20%; transform: translate(-50%, -50%); background-color: rgb(100, 100, 100); width: 300px; padding: 10px; z-index: 3;">
+        <div style="padding: 10px;">
+            <label for="apiUrl">API URL:</label>
+            <input type="text" id="apiUrl" style="width: 100%;">
+        </div>
+        <div style="padding: 10px;">
+            <label for="apiKey">API Key:</label>
+            <input type="password" id="apiKey" style="width: 100%;">
+        </div>
+        <div style="padding: 10px;">
+            <label for="modelName">Model Name:</label>
+            <input type="text" id="modelName" style="width: 100%;">
+        </div>
+        <div style="padding: 10px;">
+            <button id="saveSettings">Save Settings</button>
+        </div>
+    </div>
+
+    
+
+
+
+</html>
