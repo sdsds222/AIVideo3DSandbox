@@ -1,9 +1,22 @@
-# DroneMarchingCubes
-三维热力图控制台界面可以让用户能够在第一人称视角自由地观察空域中的各类环境指标参数的实际情况，通过三维热力图的方式，可以使用户更加直观清晰地了解到空中的如温度、湿度、噪音、颗粒物粉尘浓度、有害气体浓度等指标在立体空间中的分布情况。除此之外，用户可通过调节“深度”滑动条，动态观察特定环境数据在不同临界值下生成的等值面结构与分布特征。用户还可以通过拖动“透明度”活动条来设置三维形状的透明度。 
+# [实验性Demo] 3D可视化AI视频导演提示词生成方案
 
-The 3D heatmap console interface allows users to freely explore various environmental parameter values within the airspace from a first-person perspective. By visualizing data through 3D heatmaps, users can gain a more intuitive and clear understanding of the spatial distribution of indicators such as temperature, humidity, noise levels, particulate matter concentration, and harmful gas levels in the air. 
-In addition, users can dynamically observe the isosurface structures and distribution patterns of specific environmental data under different threshold values by adjusting the “Depth” slider. Users can also set the transparency of the 3D shapes by dragging the “Transparency” slider.
+目的是为了缓解视频提示词编写难度，优化出片效果，LLM分析三维场景和镜头输出AI视频导演指令。
 
-视频链接：https://www.bilibili.com/video/BV1vHdYYAEuV/?vd_source=d1681b7d6b38237df98a7c9aa196d8ce
+使用演示视频：https://www.bilibili.com/video/BV175NGzFEfQ
 
-![Logo](Snipaste_2025-04-12_02-40-17.png)
+
+实验项目Demo：基于3D场景的AI视频导演指令工具
+尝试使用可视化3D场景沙盘编辑器生成AI视频提示词
+目的：
+将难以描述的运镜和场景配布使用可视化3D沙盘构建框架，场景、镜头信息传入LLM智能分析，生成视频提示词
+缓解视频提示词编写难度，增强提示词指令精度，优化出片效果。
+
+原理：使用基于Three.js的3D场景编辑器为每个关键帧构建场景和镜头位置，
+并使用LLM分析所有关键帧的场景后生成视频导演指令提示词。
+
+目前尚未完善，仅进行简单流程演示概念，
+由于prompt不完善以及模型幻觉的问题，
+生成的提示词还很粗糙，效果不佳，有待后续改进。
+
+该视频提示词使用本项目生成，测试视频模型为Seedance2.0
+为了方便，借用之前使用过的管理员和小陈的人物素材进行演示。
